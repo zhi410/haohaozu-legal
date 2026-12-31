@@ -6,7 +6,8 @@
 <h2>一、只存在手機上的資料</h2>
 <table><tr><th>資料</th><th>用途</th></tr>
 <tr><td>租屋處名稱、租約日期、租金、押金</td><td>計算租期與繳租日</td></tr>
-<tr><td>屋況、報修、房租、電費與其他費用、押金、合約條款備忘、看房、溝通紀錄、歷次租期</td><td>提供 App 主要功能</td></tr>
+<tr><td>屋況、報修、房租、電費與其他費用、押金、合約條款備忘、看房、溝通紀錄、歷次租期、水表與瓦斯表讀數</td><td>提供 App 主要功能</td></tr>
+<tr><td>房東與管理員的稱呼、電話、匯款帳號（你自己填的）</td><td>繳租時複製帳號、撥號</td></tr>
 <tr><td>屋況、報修、電表、合約照片，以及拍攝時間</td><td>留存屋況、讀取電表數字。文字辨識在手機上完成，照片不會上傳</td></tr>
 <tr><td>繳費證明與溝通紀錄的照片（可以從相簿選）</td><td>附在房租或溝通紀錄上。只複製你選的那一張，App 不會讀取相簿裡的其他照片</td></tr>
 <tr><td>App 鎖（預設關閉）</td><td>Face ID、Touch ID 或手機密碼由 iOS 驗證，App 只收到成功或失敗，拿不到你的臉部或指紋資料</td></tr>
@@ -17,7 +18,9 @@
 <table><tr><th>資料</th><th>用途</th></tr>
 <tr><td>Apple 提供的登入識別碼</td><td>確認是同一個人。我們不索取你的姓名和 Email</td></tr>
 <tr><td>你填的暱稱、帳本名稱</td><td>顯示給同一個帳本的室友</td></tr>
-<tr><td>共同帳單（種類、名稱、金額、日期、分攤方式）與付清紀錄</td><td>計算誰該給誰多少</td></tr></table>
+<tr><td>共同帳單（種類、名稱、金額、日期、分攤方式）與付清紀錄</td><td>計算誰該給誰多少</td></tr>
+<tr><td>家務名稱、輪流順序與完成紀錄</td><td>顯示輪到誰</td></tr>
+<tr><td>推播裝置代碼與 App 語言（只在你打開「室友通知」時）</td><td>室友記了帳單、輪到你做家務時通知你。關閉通知或刪除帳號時一併刪除</td></tr></table>
 <p>這些資料只有同一個帳本的室友看得到。屋況、租約、電表讀數和照片不會因為共享而上傳。</p>
 <h2>三、購買紀錄</h2>
 <p>付款由 Apple 處理，我們拿不到你的信用卡資料。為了確認你買了哪個方案，當你使用付費功能或查看方案時，本 App 會透過 RevenueCat 處理購買紀錄、一組隨機產生的匿名編號，以及裝置與系統版本等基本資訊。這個編號不會跟你的室友共享帳號連結。購買、續訂、取消或退款時，我們的伺服器也會記錄方案、金額、幣別、國家或地區、時間和交易編號，用來統計營收；營運通知會送到我們的私人 Discord 頻道，內容包含匿名編號。</p>
@@ -26,7 +29,7 @@
 <tr><td>Supabase（資料庫位於日本東京）</td><td>共享帳本與登入、購買統計</td></tr>
 <tr><td>RevenueCat（美國）</td><td>購買狀態</td></tr>
 <tr><td>Discord（美國）</td><td>購買通知與統計</td></tr>
-<tr><td>Apple</td><td>登入、付款</td></tr></table>
+<tr><td>Apple</td><td>登入、付款、推播通知</td></tr></table>
 <p>手機連線到這些服務時，對方的系統紀錄可能包含 IP 位址。除了法律要求，我們不會把資料提供給其他人。</p>
 <h2>五、你自己分享的檔案</h2>
 <p>報告 PDF、報修照片、年度回顧圖片、加密備份等檔案，只有在你按下分享或儲存時才會離開 App，去向由你決定。備份檔用你設定的密碼加密，我們沒有密碼，也無法幫你解開。</p>
@@ -49,7 +52,8 @@
 <h2>1. Data that stays on your phone</h2>
 <table><tr><th>Data</th><th>Purpose</th></tr>
 <tr><td>Home name, lease dates, rent and deposit</td><td>Working out lease and rent dates</td></tr>
-<tr><td>Room condition, repairs, rent, electricity and other bills, deposit, lease notes, viewings, landlord notes and past lease terms</td><td>Core app features</td></tr>
+<tr><td>Room condition, repairs, rent, electricity and other bills, deposit, lease notes, viewings, landlord notes, past lease terms, and water and gas meter readings</td><td>Core app features</td></tr>
+<tr><td>Your landlord’s and building manager’s names, phone numbers and bank details (entered by you)</td><td>Copying account details and calling</td></tr>
 <tr><td>Room, repair, meter and lease photos, with the time taken</td><td>Keeping a record and reading the meter. Text recognition runs on your phone and photos are never uploaded</td></tr>
 <tr><td>Receipt and landlord-note photos (can come from your library)</td><td>Attached to rent or a note. Only the photo you pick is copied; the App doesn’t read the rest of your library</td></tr>
 <tr><td>App lock (off by default)</td><td>iOS checks Face ID, Touch ID or your passcode. The App only learns whether it succeeded and never gets face or fingerprint data</td></tr>
@@ -60,7 +64,9 @@
 <table><tr><th>Data</th><th>Purpose</th></tr>
 <tr><td>The sign-in identifier provided by Apple</td><td>Recognizing you. We don’t ask for your name or email</td></tr>
 <tr><td>The display name and ledger name you enter</td><td>Shown to roommates in the same ledger</td></tr>
-<tr><td>Shared bills (type, title, amount, date, split) and settlements</td><td>Working out who owes whom</td></tr></table>
+<tr><td>Shared bills (type, title, amount, date, split) and settlements</td><td>Working out who owes whom</td></tr>
+<tr><td>Chore names, rotation order and completion records</td><td>Showing whose turn it is</td></tr>
+<tr><td>Push token and app language (only if you turn on Roommate notifications)</td><td>Notifying you when a roommate adds a bill or it’s your turn for a chore. Deleted when you turn notifications off or delete your account</td></tr></table>
 <p>Only roommates in the same ledger can see this. Sharing never uploads your room records, lease, meter readings or photos.</p>
 <h2>3. Purchases</h2>
 <p>Apple handles payment and we never receive your card details. To confirm which plan you have, the App uses RevenueCat when you use paid features or view plans. It processes your purchase history, a random anonymous ID, and basic details such as device and system version. That ID isn’t linked to your roommate sharing account. When you buy, renew, cancel or get a refund, our server also records the plan, amount, currency, country or region, time and transaction ID so we can total our sales. Sales alerts go to our private Discord channel and include the anonymous ID.</p>
@@ -69,7 +75,7 @@
 <tr><td>Supabase (database in Tokyo, Japan)</td><td>Shared ledgers, sign-in and sales totals</td></tr>
 <tr><td>RevenueCat (United States)</td><td>Purchase status</td></tr>
 <tr><td>Discord (United States)</td><td>Sales alerts and totals</td></tr>
-<tr><td>Apple</td><td>Sign-in and payment</td></tr></table>
+<tr><td>Apple</td><td>Sign-in, payment and push notifications</td></tr></table>
 <p>Their system logs may include your IP address when your phone connects. We don’t give data to anyone else unless the law requires it.</p>
 <h2>5. Files you share</h2>
 <p>PDF reports, repair photos, year-in-review images and encrypted backups leave the App only when you share or save them, and you decide where they go. Backups are encrypted with your password. We don’t have it and can’t unlock them for you.</p>
